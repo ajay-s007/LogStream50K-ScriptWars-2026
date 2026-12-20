@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<title>LogStream 50K · Script Wars 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">LS</div>
+      <div><div class="brand-name">LogStream <span>50K</span></div><div class="brand-sub">SCRIPT WARS 2026 · TASK 04</div></div>
+    </div>
+    <div class="top-status"><span class="live-dot"></span><span id="streamStatus">STREAMING</span><span class="status-divider"></span><span id="uptime">00:00</span></div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div><div class="eyebrow">VIRTUALIZED TERMINAL</div><h1>System log inspector<span>.</span></h1><p>50,000 records. Live telemetry. A hard cap of 60 rendered rows.</p></div>
+      <div class="intro-chip"><span class="chip-dot"></span> VANILLA JS ENGINE</div>
+    </section>
+
+    <section class="stats-grid" aria-label="Live statistics">
+      <article class="stat-card"><div class="stat-label">TOTAL LOGS</div><div class="stat-value" id="totalCount">50,000</div><div class="stat-foot"><span class="stat-indicator blue"></span> Historical + live</div></article>
+      <article class="stat-card"><div class="stat-label">FILTERED COUNT</div><div class="stat-value" id="filteredCount">50,000</div><div class="stat-foot"><span class="stat-indicator violet"></span> Current view</div></article>
+      <article class="stat-card"><div class="stat-label">ACTIVE DOM NODES</div><div class="stat-value" id="domCount">0 / 60</div><div class="stat-foot"><span class="stat-indicator green"></span> Strict render pool</div></article>
+      <article class="stat-card"><div class="stat-label">INGEST RATE</div><div class="stat-value" id="rateCount">25<span class="unit">/s</span></div><div class="stat-foot"><span class="stat-indicator amber"></span> Incoming events</div></article>
+    </section>
+
+    <section class="terminal-card">
+      <div class="terminal-head">
+        <div class="terminal-title"><span class="terminal-icon">⌘</span><div><strong>LIVE TERMINAL</strong><small>production-api / stream-01</small></div></div>
+        <div class="terminal-actions"><span class="connection"><i></i> Connected</span><button id="pauseBtn" class="btn btn-primary">Ⅱ Pause stream</button></div>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-group" role="group" aria-label="Filter by log level">
+          <button class="filter active" data-level="ALL">All levels</button>
+          <button class="filter" data-level="INFO"><i class="level-dot info"></i> INFO</button>
+          <button class="filter" data-level="WARN"><i class="level-dot warn"></i> WARN</button>
+          <button class="filter" data-level="ERROR"><i class="level-dot error"></i> ERROR</button>
+          <button class="filter" data-level="DEBUG"><i class="level-dot debug"></i> DEBUG</button>
+        </div>
+        <div class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search logs or keywords..." autocomplete="off"><kbd>ENTER</kbd></div>
+      </div>
+
+      <div class="match-toolbar">
+        <div id="matchInfo">Search to find matching log entries</div>
+        <div class="match-actions"><button id="prevMatch" class="btn btn-small" disabled>↑ Previous</button><button id="nextMatch" class="btn btn-small" disabled>↓ Next</button></div>
+      </div>
+
+      <div class="log-header"><span>LEVEL</span><span>TIMESTAMP</span><span>MESSAGE</span><span>SOURCE</span></div>
+      <div id="logViewport" class="log-viewport" tabindex="0" aria-label="Virtualized log entries">
+        <div id="spacer" class="spacer"><div id="rowLayer" class="row-layer"></div></div>
+      </div>
+      <div class="terminal-foot"><div><span class="foot-pulse"></span><span id="viewStatus">Showing latest events</span></div><button id="jumpLatest" class="btn btn-jump hidden">↓ Jump to Latest</button><div class="foot-right">MAX DOM <b>60</b> <span>·</span> ROW HEIGHT <b>28PX</b></div></div>
+    </section>
+    <div class="bottom-note"><span>ⓘ</span> Virtual rendering keeps the DOM lightweight by recycling a fixed pool of row elements.</div>
+  </main>
+  <footer><span>LOGSTREAM 50K</span><span>BUILT FOR SCRIPT WARS 2026</span><span>PURE HTML · CSS · JAVASCRIPT</span></footer>
+</div>
+<script src="generator.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
