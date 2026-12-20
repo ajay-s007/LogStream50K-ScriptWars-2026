@@ -94,13 +94,13 @@ Add actual screenshots or a short screen recording showing:
 - Jump to Latest functionality.
 - Live streaming at 25 records per second.
 
-## screenshot:
+screenshot:
 
 "![LogStream 50K dashboard]
 
 Screenshot_20261220_114612.jpg
 
-Data Generator Note
+## Data Generator Note
 
 The challenge brief refers to a provided "generator.js" starter file. The project materials used for this implementation did not include the organizer-provided starter file.
 
