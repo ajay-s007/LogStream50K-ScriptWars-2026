@@ -97,6 +97,7 @@ Add actual screenshots or a short screen recording showing:
 ## screenshot:
 
 "![LogStream 50K dashboard]
+
 Screenshot_20261220_114612.jpg
 
 Data Generator Note
