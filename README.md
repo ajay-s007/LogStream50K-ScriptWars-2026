@@ -94,9 +94,10 @@ Add actual screenshots or a short screen recording showing:
 - Jump to Latest functionality.
 - Live streaming at 25 records per second.
 
-## Example screenshot:
+## screenshot:
 
-"![LogStream 50K dashboard](screenshots/logstream-dashboard.png)"
+"![LogStream 50K dashboard]
+Screenshot_20261220_114612.jpg
 
 Data Generator Note
 
