@@ -7,13 +7,13 @@ Built for SCRIPT WARS 2026 – Task 04
 🔗 Live Demo: https://logstream50k-scriptwars-2026.netlify.app
 📦 GitHub Repository: https://github.com/ajay-s007/LogStream50K-ScriptWars-2026
 
-Overview
+## Overview
 
 LogStream 50K is a browser-based log inspector built using pure HTML, CSS, and Vanilla JavaScript.
 
 It handles 50,000 initial log records and continuously streams 25 new records per second while maintaining a strict maximum of 60 rendered ".log-row" DOM elements.
 
-Features
+## Features
 
 - Loads 50,000 initial log records.
 - Streams 25 new log records per second.
@@ -33,7 +33,7 @@ Features
 - Safe DOM rendering using "textContent".
 - Responsive terminal interface.
 
-Technical Implementation
+## Technical Implementation
 
 Virtual Scrolling
 
@@ -45,15 +45,15 @@ Only the required visible records are rendered. A fixed pool of 60 ".log-row" el
 
 The visible range is positioned using a spacer and calculated vertical offset.
 
-Live Streaming
+## Live Streaming
 
 The application generates 25 new log records per second. Rendering updates are batched using "requestAnimationFrame" to reduce unnecessary DOM operations.
 
-Filtering and Search
+## Filtering and Search
 
 Level filters and keyword search operate on the log dataset. Search matches are highlighted, and Next/Previous navigation moves the virtual viewport to the selected matching record.
 
-README Questions
+## README Questions
 
 Q1. How does the application update ".log-row" elements on scroll, and how is the 60-node limit guaranteed?
 
@@ -81,7 +81,7 @@ const targetTop = Math.max(
 
 This uses the filtered position rather than the original unfiltered log index, ensuring that navigation reaches the correct matching record after applying a level filter.
 
-Evidence
+## Evidence
 
 Add actual screenshots or a short screen recording showing:
 
@@ -94,7 +94,7 @@ Add actual screenshots or a short screen recording showing:
 - Jump to Latest functionality.
 - Live streaming at 25 records per second.
 
-Example screenshot:
+## Example screenshot:
 
 "![LogStream 50K dashboard](screenshots/logstream-dashboard.png)"
 
@@ -106,7 +106,7 @@ Therefore, this repository includes a locally implemented "generator.js" that ge
 
 If the organizers provide the original starter generator, it can be integrated while keeping the virtualization renderer unchanged.
 
-Technologies
+## Technologies
 
 - HTML5
 - CSS3
